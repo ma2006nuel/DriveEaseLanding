@@ -1,0 +1,83 @@
+Create a modern, motion-enhanced, and creative landing page for a car rental business called DriveEase (you can replace with client’s real business name).
+
+The landing page should feel professional, innovative, and trustworthy, appealing to travelers, business professionals, and families. It should combine modern UI trends (glassmorphism, gradients, motion effects, clean typography) with a conversion-focused design.
+
+Structure & Sections:
+
+Hero Section
+
+Large headline: “Rent the Perfect Car in Minutes”
+
+Subheading: “Affordable, reliable, and stylish car rentals — available anytime, anywhere.”
+
+Visible CTA buttons: “Book Now” (primary, bold) and “Browse Fleet” (secondary).
+
+Background: dynamic motion effect (e.g., subtle animated road line, moving car silhouette, or gradient waves).
+
+Fleet Showcase Section
+
+Grid/carousel of car images (compact, SUVs, luxury).
+
+Each car card should have: image, car name, price/day, and CTA: “Rent Now.”
+
+Hover animations (zoom-in or glassmorphism highlight).
+
+Why Choose Us Section
+
+3–4 benefit cards with icons and motion:
+
+“Wide Range of Cars”
+
+“Instant Booking”
+
+“Affordable Prices”
+
+“24/7 Customer Support”
+
+Each card should animate on scroll.
+
+Booking Process (How It Works)
+
+3-step timeline with motion/animation:
+
+Choose your car → Pick your dates → Drive away.
+
+Each step should have an icon, short description, and a smooth fade-in animation.
+
+Customer Testimonials
+
+Stylish testimonial cards with photos/avatars, names, and quotes.
+
+Animated carousel (auto-scroll with option to swipe).
+
+Special Offers / Featured Deals Section
+
+Highlight promotions like “Weekend Getaway: 20% Off SUVs” or “Luxury for Less: Drive a BMW from $80/day.”
+
+Include CTA: “Claim Offer”.
+
+Call-to-Action Banner
+
+Full-width with bold headline: “Your Next Adventure Starts Here”.
+
+CTA: “Book Your Car Today”.
+
+Background motion (gradient waves or moving car outlines).
+
+Footer
+
+Logo, quick links (Fleet, About, Contact, FAQ), contact details, and social media icons.
+
+Design Style:
+
+Color Palette: Sleek combination of dark backgrounds (charcoal/black) with bright accents (electric blue, lime green, or orange).
+
+Typography: Modern sans-serif (bold for headings, clean for body text).
+
+Motion & Interactions: Smooth scroll animations, hover effects, carousels, fade-ins, and parallax backgrounds.
+
+UI Patterns: Card-based layout, glassmorphism overlays, bold CTA buttons with gradient effects.
+
+Goal:
+
+The landing page should inspire trust, look modern and premium, and make booking a car feel quick and exciting. CTAs must be visible, engaging, and conversion-driven.
