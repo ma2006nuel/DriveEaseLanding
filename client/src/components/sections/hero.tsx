@@ -3,8 +3,17 @@ import { motion } from "framer-motion";
 export default function Hero() {
   return (
     <section className="hero-bg min-h-screen flex items-center relative overflow-hidden pt-20" data-testid="hero-section">
+      {/* Background Car Image */}
+      <div className="absolute inset-0 z-0">
+        <img 
+          src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
+          alt="Luxury car background" 
+          className="w-full h-full object-cover opacity-30"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-background/90"></div>
+      </div>
       <div className="road-line"></div>
-      <div className="container mx-auto px-6 text-center">
+      <div className="container mx-auto px-6 text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
